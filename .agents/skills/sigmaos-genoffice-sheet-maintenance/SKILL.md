@@ -1,6 +1,6 @@
 ---
 name: sigmaos-genoffice-sheet-maintenance
-description: Maintain SigmaOS-genoffice-sheet (system): SigmaOS GenOffice — Spreadsheet component
+description: "Maintain SigmaOS-genoffice-sheet (system): SigmaOS GenOffice — Spreadsheet component"
 ---
 
 # SigmaOS-genoffice-sheet Maintenance & Parity Skill
