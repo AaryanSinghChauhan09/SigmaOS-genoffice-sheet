@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS GenOffice — Spreadsheet component
+- **Description:** GenOffice spreadsheet library
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-genoffice-sheet` · Version `0.1.0` · Kind `office` · Category `productivity`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
