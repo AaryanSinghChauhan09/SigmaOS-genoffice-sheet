@@ -1,6 +1,6 @@
 # SigmaOS-genoffice-sheet
 
-- **Description:** SigmaOS GenOffice — Spreadsheet component
+- **Description:** GenOffice spreadsheet library
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~387 non-empty LOC
 - **Tests:** none detected
